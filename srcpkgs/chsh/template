@@ -1,7 +1,7 @@
 # Template file for 'chsh'
 pkgname=chsh
 version=1.0.1
-revision=1
+revision=2
 archs="aarch64"
 depends="jq>=0"
 short_desc="Change login shell utility for CrestEditor"
